@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+<title id="title">Adarsh Muchatte — Low-poly digital worlds</title>
+<desc id="desc">A calm, cinematic low-poly landscape with layered mountains, a glowing planet, pine silhouettes and a quiet lake.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#152d2a"/><stop offset=".58" stop-color="#456c61"/><stop offset="1" stop-color="#e5b985"/></linearGradient>
+  <radialGradient id="sun"><stop offset="0" stop-color="#fff3c7"/><stop offset=".72" stop-color="#e7c58d"/><stop offset="1" stop-color="#d89b6b"/></radialGradient>
+  <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6f9b8a"/><stop offset="1" stop-color="#193d39"/></linearGradient>
+  <clipPath id="clip"><rect x="0" y="0" width="1400" height="520" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1400" height="520" fill="url(#sky)"/>
+<circle cx="1050" cy="142" r="88" fill="url(#sun)" opacity=".96"/>
+<circle cx="1050" cy="142" r="106" fill="none" stroke="#f8e5b8" stroke-opacity=".22" stroke-width="1.5"/>
+<path d="M0 310 L155 188 L278 290 L430 142 L598 302 L754 192 L888 302 L1035 213 L1205 314 L1312 224 L1400 292 V520 H0Z" fill="#2b5148"/>
+<path d="M155 188 L210 242 L278 290 L226 278 L193 293Z" fill="#6e8d72"/>
+<path d="M430 142 L493 231 L598 302 L524 271 L475 280Z" fill="#8ca58a"/>
+<path d="M430 142 L398 230 L355 251 L430 142 L462 208Z" fill="#587c6a"/>
+<path d="M754 192 L811 256 L888 302 L833 283 L789 290Z" fill="#72917b"/>
+<path d="M1035 213 L1098 263 L1205 314 L1129 290 L1083 296Z" fill="#5e806c"/>
+<path d="M0 346 L178 282 L337 360 L514 279 L680 360 L852 286 L1014 357 L1184 283 L1400 354 V520 H0Z" fill="#244a42"/>
+<path d="M0 382 L210 320 L391 391 L580 326 L750 394 L950 324 L1134 391 L1285 330 L1400 366 V520 H0Z" fill="#183b37"/>
+<path d="M0 386 Q350 363 700 397 T1400 382 V520 H0Z" fill="url(#lake)"/>
+<path d="M815 405 L1040 398 L1120 405 L905 411Z" fill="#e7c58d" opacity=".5"/>
+<path d="M930 430 L1180 422 L1250 428 L1010 436Z" fill="#e7c58d" opacity=".28"/>
+<path d="M610 457 L850 451 L900 457 L690 462Z" fill="#b9d0b3" opacity=".26"/>
+<g fill="#132e2b"><path d="M70 410 L105 315 L140 410Z"/><path d="M82 385 L105 290 L128 385Z"/><path d="M122 422 L156 327 L190 422Z"/><path d="M1270 407 L1308 294 L1346 407Z"/><path d="M1290 380 L1308 278 L1326 380Z"/><path d="M1190 426 L1220 344 L1250 426Z"/></g>
+<g fill="#345b4e"><path d="M105 315 L140 410 L105 389Z"/><path d="M156 327 L190 422 L156 396Z"/><path d="M1308 294 L1346 407 L1308 378Z"/></g>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#f5f0df">
+<text x="76" y="82" font-size="15" letter-spacing="4" opacity=".85">ADARSH MUCHATTE / DIGITAL WORLDS</text>
+<text x="72" y="166" font-size="54" font-weight="700" letter-spacing="-1">Building with logic.</text>
+<text x="72" y="224" font-size="54" font-weight="700" letter-spacing="-1">Designing with wonder.</text>
+<text x="76" y="266" font-size="18" letter-spacing="1.2" opacity=".88">FULL-STACK  ·  3D WEB  ·  AI APPLICATIONS  ·  CLOUD</text>
+<text x="1324" y="478" text-anchor="end" font-size="12" letter-spacing="2" opacity=".7">VOL. 01 — ALWAYS EXPLORING</text>
+</g>
+<path d="M72 292 H270" stroke="#e5c18a" stroke-width="3" stroke-linecap="round"/>
+</g></svg>
