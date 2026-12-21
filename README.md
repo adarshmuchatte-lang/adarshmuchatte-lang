@@ -1,75 +1,124 @@
-[README (16).md](https://github.com/user-attachments/files/36648261/README.16.md)
-<img src="assets/banner.svg" width="100%" alt="Adarsh Muchatte, full-stack, 3D web and AI builder"/>
+[README (17).md](https://github.com/user-attachments/files/36648357/README.17.md)
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=9B7FD1&center=true&vCenter=true&width=700&lines=I+build+worlds+that+run+in+a+browser;React+%C2%B7+Three.js+%C2%B7+Node.js+%C2%B7+AWS;AeroWise%3A+95.6%2F100+in+Hack2skill+AI+evaluation" alt="Animated introduction"/>
-</p>
+<img src="./assets/lowpoly-hero.svg" width="100%" alt="Low-poly landscape"/>
 
-<p align="center">
-  <a href="https://linkedin.com/in/adarshmuchatte"><img src="https://img.shields.io/badge/LinkedIn-connect-5b4a7d?style=for-the-badge"/></a>
-  <a href="mailto:adarshmuchatte@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-e79c8b?style=for-the-badge"/></a>
-</p>
+<a href="https://www.linkedin.com/in/adarsh-muchatte-9a3582332"><img src="https://img.shields.io/badge/LINKEDIN-456c61?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:adarshmuchatte@gmail.com"><img src="https://img.shields.io/badge/EMAIL-d89b6b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<img src="assets/h-about.svg" width="100%" alt="About me"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&color=6F9B8A&center=true&vCenter=true&width=760&lines=Information+Technology+%40+VIT+Vellore;Crafting+immersive+web+experiences;Building+AI-powered+applications" alt="Animated intro"/>
 
-Third-year B.Tech IT student at **VIT Vellore**. I build immersive web experiences and AI-powered apps, and practise DSA in C++ and Java.
-**Incoming Full Stack Developer Intern at Qubenix AI.**
+</div>
 
-```js
-const adarsh = {
-  builds: ["immersive 3D web", "AI-powered apps", "serverless on AWS"],
-  practising: ["DSA in C++ and Java"],
-  alsoTinkersWith: ["Arduino", "RFID", "sensors"],
-};
+<img src="./assets/s-about.svg" width="100%" alt="A little about me"/>
+
+I’m **Adarsh Muchatte**, an Information Technology undergraduate at **VIT Vellore**. I like where engineering meets imagination: 3D websites, useful AI apps and cloud systems.
+
+- 🌍 Exploring full-stack, AI, AWS and 3D interfaces
+- 🧠 Practising DSA with C++ and Java
+- 🎯 Looking for software, full-stack and AI-application internships
+
+<img src="./assets/s-builds.svg" width="100%" alt="Featured builds"/>
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/adarshmuchatte-lang/aerowise-air-quality-assistant"><img src="./assets/p-aero.svg" width="100%" alt="AeroWise"/></a><br/>3D forecast and AI health guidance with React, Three.js, Express and Gemini. Scored 95.6/100, ranked #702 of 57,107 in Hack2skill Challenge 6.</td><td width="50%" valign="top"><a href="https://github.com/adarshmuchatte-lang/cloudarchitect-ai"><img src="./assets/p-cloud.svg" width="100%" alt="CloudArchitect AI"/></a><br/>Team project: rules choose AWS services, Bedrock explains them. Lambda, Cognito, DynamoDB.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/adarshmuchatte-lang/abyss-the-last-frontier"><img src="./assets/p-abyss.svg" width="100%" alt="ABYSS"/></a><br/>Scroll through ocean depth zones. Built with Three.js.</td><td width="50%" valign="top"><a href="https://github.com/adarshmuchatte-lang/Exodus"><img src="./assets/p-space.svg" width="100%" alt="Space and portals"/></a><br/>Space journeys, portals and particles in the browser.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/adarshmuchatte-lang?tab=repositories"><img src="./assets/p-senti.svg" width="100%" alt="SentiBot"/></a><br/>Python, Flask and PostgreSQL chat app with analytics and export.</td><td width="50%" valign="top"><a href="https://github.com/adarshmuchatte-lang?tab=repositories"><img src="./assets/p-luggage.svg" width="100%" alt="Smart Luggage"/></a><br/>Arduino, RFID, PIR sensor and GSM security prototype.</td></tr>
+</table>
+
+<img src="./assets/s-toolkit.svg" width="100%" alt="The toolkit"/>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,html,css" alt="java,cpp,c,python,js,html,css"/>
+
+<img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,threejs" alt="react,vite,nodejs,express,mongodb,threejs"/>
+
+<img src="https://skillicons.dev/icons?i=aws,vercel,netlify,git,github,vscode,arduino" alt="aws,vercel,netlify,git,github,vscode,arduino"/>
+
+</div>
+
+<img src="./assets/s-telemetry.svg" width="100%" alt="GitHub telemetry"/>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=adarshmuchatte-lang&hide_border=true&background=ffffff&ring=456c61&fire=d89b6b" alt="Contribution streak"/>
+
+</div>
+
+<img src="./assets/s-beyond.svg" width="100%" alt="Beyond the code"/>
+
+- International Research Olympiad: qualified
+- MHT CET 2024: 97.85 percentile (PCM)
+- Learning: McKinsey.org Forward, Google AI Essentials, Google Cloud Generative AI, Claude 101, IBM Python for Data Science, Forage job simulations
+
+<img src="./assets/s-connect.svg" width="100%" alt="Let’s connect"/>
+
+Drag to rotate the gem:
+
+```stl
+solid gem
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 10 0 0
+vertex 5 5 8
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 10 0 0
+vertex 10 10 0
+vertex 5 5 8
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 10 10 0
+vertex 0 10 0
+vertex 5 5 8
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 10 0
+vertex 0 0 0
+vertex 5 5 8
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 10 0 0
+vertex 0 0 0
+vertex 5 5 -8
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 10 10 0
+vertex 10 0 0
+vertex 5 5 -8
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 10 0
+vertex 10 10 0
+vertex 5 5 -8
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0 0 0
+vertex 0 10 0
+vertex 5 5 -8
+endloop
+endfacet
+endsolid gem
 ```
 
-<img src="assets/room.svg" width="100%" alt="Pixel art coding room"/>
+<div align="center">
 
-<img src="assets/h-work.svg" width="100%" alt="Featured work"/>
+*Curiosity is the compass. Code is the craft.*
 
-<p align="center">
-  <a href="https://github.com/adarshmuchatte-lang/aerowise-air-quality-assistant"><img src="assets/aerowise.svg" width="49%" alt="AeroWise"/></a>
-  <a href="https://github.com/adarshmuchatte-lang/cloudarchitect-ai"><img src="assets/cloud.svg" width="49%" alt="CloudArchitect AI"/></a>
-  <a href="https://github.com/adarshmuchatte-lang/abyss-the-last-frontier"><img src="assets/abyss.svg" width="49%" alt="ABYSS"/></a>
-  <a href="https://github.com/adarshmuchatte-lang/Exodus"><img src="assets/exodus.svg" width="49%" alt="Exodus"/></a>
-</p>
-
-| Project | What it does | Built with |
-|---|---|---|
-| 🌍 **[AeroWise](https://github.com/adarshmuchatte-lang/aerowise-air-quality-assistant)** · [live](https://aerowise-air-quality-assistant-jpbdsvyn0-adarshmuchatte-9045.vercel.app/) | 3D air-quality assistant with a 12-hour forecast and AI guidance | React, R3F, Express, Gemini |
-| ☁️ **[CloudArchitect AI](https://github.com/adarshmuchatte-lang/cloudarchitect-ai)** (team of 3) | Recommends AWS architectures by rules; Bedrock explains them | Lambda, Cognito, DynamoDB |
-| 🌊 **[ABYSS](https://github.com/adarshmuchatte-lang/abyss-the-last-frontier)** | Scroll-driven dive through ocean depth zones | Three.js, Vite |
-| 🚀 **[Exodus](https://github.com/adarshmuchatte-lang/Exodus)** | 3D generation-ship experience | Three.js |
-| 🌀 **[Dimensional Portal](https://github.com/adarshmuchatte-lang/dimensional-portal)** | Particle portals | Three.js |
-| 🧩 **[LeetCode Solutions](https://github.com/adarshmuchatte-lang/LeetCode-Solutions)** | DSA practice | C++ and more |
-
-<details><summary><b>More builds</b></summary>
-
-- **InternOps:** intern management platform (React, Express, MongoDB)
-- **SentiBot:** sentiment chatbot (Flask, PostgreSQL)
-- **Smart Luggage Alarm:** Arduino, RFID, PIR and GSM
-</details>
-
-<img src="assets/h-tools.svg" width="100%" alt="Toolbox"/>
-
-<p align="center"><img src="https://skillicons.dev/icons?i=java,c,cpp,python,js,html,css,react,vite,threejs,nodejs,express,mongodb,aws,vercel,netlify,arduino,git,github,vscode&perline=10" alt="Tech stack"/></p>
-
-<img src="assets/h-wins.svg" width="100%" alt="Wins"/>
-
-- 🏅 AeroWise ranked **#702 of 57,107 participants**, Hack2skill Challenge 6
-- 🔬 Qualified in the International Research Olympiad
-- 📈 97.85 percentile (PCM), MHT CET 2024
-
-**Learning:** Google AI Essentials · Introduction to Generative AI (Google Cloud) · Python for Data Science (IBM) · McKinsey Forward
-
-<img src="assets/h-activity.svg" width="100%" alt="Activity"/>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=adarshmuchatte-lang&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
-</p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adarshmuchatte-lang/adarshmuchatte-lang/output/snake-dark.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/adarshmuchatte-lang/adarshmuchatte-lang/output/snake.svg" alt="Snake eating my contributions"/>
-</picture>
-
-<img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
+</div>
