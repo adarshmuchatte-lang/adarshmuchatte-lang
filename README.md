@@ -1,4 +1,3 @@
-[README (19).md](https://github.com/user-attachments/files/36649064/README.19.md)
 <div align="center">
 
 <img src="./assets/banner.svg" width="100%" alt="ADII.EXE — animated neon aurora observatory, faceted mountains and a glowing planet" />
