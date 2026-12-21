@@ -1,4 +1,3 @@
-[Uploading README (15).md…]()
 <img src="assets/banner.svg" width="100%" alt="Adarsh Muchatte, full-stack, 3D web and AI builder"/>
 
 <p align="center">
