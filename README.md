@@ -1,118 +1,185 @@
-[README.md](https://github.com/user-attachments/files/36648444/README.md)
+[Uploading Adarsh-Profile-README-Final.md…]()
 <div align="center">
 
-<img src="./assets/hero-lowpoly-animated.gif" width="100%" alt="Animated low-poly mountains, moon and lake with Building with logic. Designing with wonder."/>
+<img src="./assets/banner.svg" width="100%" alt="ADII — systems online, building worlds in the browser" />
 
-<br/>
+<br />
 
-<a href="https://github.com/adarshmuchatte-lang?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-244a42?style=for-the-badge&logo=github&logoColor=f5f0df" alt="Explore projects"/></a>
-<a href="https://www.linkedin.com/in/adarsh-muchatte-9a3582332"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-456c61?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:adarshmuchatte@gmail.com"><img src="https://img.shields.io/badge/SAY_HELLO-EMAIL-d89b6b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/adarshmuchatte-lang">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3500&pause=900&color=7DD3FC&center=true&vCenter=true&width=760&height=48&lines=%3E+INITIALIZING+ADII.EXE;%3E+B.Tech+IT+%40+VIT+Vellore;%3E+Building+immersive+web+experiences;%3E+Exploring+React+%26+Three.js;%3E+Building+AI-powered+AWS+cloud+tools;%3E+Learning+DSA+with+C%2B%2B+%26+Java;%3E+STATUS%3A+ALWAYS+SHIPPING" alt="Animated introduction" />
+</a>
 
-<br/><br/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2400&pause=500&color=8ABFA0&center=true&vCenter=true&width=760&height=34&lines=Information+Technology+%40+VIT+Vellore;Crafting+immersive+web+experiences;Building+AI-powered+applications;Exploring+cloud+architecture+and+3D+web;Always+learning.+Always+shipping." alt="Animated introduction"/>
+<br />
+
+<img src="./assets/status.svg" width="100%" alt="Status online · VIT Vellore · 3D web development · AI and cloud · DSA and C++" />
+
+<br /><br />
+
+<a href="https://github.com/adarshmuchatte-lang?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE-PROJECTS-0b0f14?style=for-the-badge&logo=github&logoColor=7dd3fc&labelColor=111827" alt="Explore projects" />
+</a>
+<a href="https://www.linkedin.com/in/adarsh-muchatte-9a3582332">
+  <img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0b0f14?style=for-the-badge&logo=linkedin&logoColor=7dd3fc&labelColor=111827" alt="Connect on LinkedIn" />
+</a>
+<a href="mailto:adarshmuchatte@gmail.com">
+  <img src="https://img.shields.io/badge/CONTACT-EMAIL-0b0f14?style=for-the-badge&logo=gmail&logoColor=ec4899&labelColor=111827" alt="Send email" />
+</a>
+
+<br /><br />
+
+<img src="./assets/terminal.svg" width="100%" alt="Terminal boot sequence" />
+
 </div>
 
 ---
 
-<div align="center"><img src="./assets/section-about.gif" width="100%" alt="Animated about section header"/></div>
+## `01 / TRANSMISSION`
 
-Hey, I'm **Adarsh Muchatte**, an Information Technology undergraduate at **VIT Vellore, India**.
+Hey, I'm **Adarsh Muchatte** — an Information Technology student at **VIT Vellore**, interested in building web experiences that feel as good as they function.
 
-I enjoy the intersection where engineering meets imagination: interactive 3D websites, useful AI applications, and cloud systems that solve real problems. I care about maintainable code, thoughtful fallbacks, accessibility, and honest product behaviour.
+I enjoy combining frontend development, interactive 3D visuals, AI-powered applications, and practical software engineering. I'm also strengthening my problem-solving and data-structures fundamentals as I work toward software development opportunities.
 
-- 🌍 **Exploring:** full-stack development, AI applications, AWS and immersive 3D interfaces
-- 🧪 **Building with:** React, Three.js, Node.js, Python and cloud services
-- 🧠 **Practising:** data structures and algorithms with C++ and Java
-- 🎯 **Interested in:** software engineering, full-stack and AI-application opportunities
-- 📍 **Based at:** VIT Vellore, Tamil Nadu, India
+- 🚀 **Building:** immersive, interactive web projects and AI-powered applications
+- ☁️ **Exploring:** AWS, cloud architecture, Amazon Bedrock, React, and Three.js
+- 🧠 **Practising:** DSA and problem-solving with C++ and Java
+- 🤝 **Interested in:** SDE / full-stack internships and collaborative projects
 
-<div align="center"><img src="./assets/section-projects.gif" width="100%" alt="Animated featured projects section header"/></div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/adarshmuchatte-lang?tab=repositories"><img src="./assets/project-aerowise.gif" width="100%" alt="Animated AeroWise project card"/></a>
-**AeroWise — 3D Air Intelligence OS**
-
-A cinematic air-quality experience with forecast exploration and AI-assisted guidance. Built with React, Vite, Three.js/React Three Fiber, Framer Motion, Express and Gemini API.
-
-Reported Hack2skill Challenge 6 evaluation: **95.6/100**, rank **#702 of 57,107** participants.
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/adarshmuchatte-lang/cloudarchitect-ai"><img src="./assets/project-cloudarchitect.gif" width="100%" alt="Animated CloudArchitect AI project card"/></a>
-**CloudArchitect AI**
-
-An AWS architecture recommender using Lambda, API Gateway, Cognito, DynamoDB, Amazon Bedrock and SAM/CloudFormation. Deterministic rules choose services; Bedrock explains recommendations.
-
-[Open repository →](https://github.com/adarshmuchatte-lang/cloudarchitect-ai)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/adarshmuchatte-lang/abyss-the-last-frontier"><img src="./assets/project-abyss.gif" width="100%" alt="Animated ABYSS project card"/></a>
-**ABYSS — The Last Frontier**
-
-An underwater exploration experience built around ocean-depth zones, atmospheric visuals and deep-sea discoveries.
-
-[Open repository →](https://github.com/adarshmuchatte-lang/abyss-the-last-frontier)
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/adarshmuchatte-lang?tab=repositories"><img src="./assets/project-portal.gif" width="100%" alt="Animated portal-themed project card"/></a>
-**ECLIPSE / EXODUS / Dimensional Portal**
-
-Immersive browser experiments exploring space journeys, portals, particles and cinematic storytelling.
-
-[Explore repositories →](https://github.com/adarshmuchatte-lang?tab=repositories)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="./assets/project-sentibot.gif" width="100%" alt="Animated SentiBot project card"/>
-**SentiBot — AI Sentiment Chatbot**
-
-A Python, Flask and PostgreSQL chat application concept with sentiment scoring, conversation analytics, message history and TXT/PDF export.
-</td>
-<td width="50%" valign="top">
-<img src="./assets/project-luggage.gif" width="100%" alt="Animated smart luggage security project card"/>
-**Smart Luggage Security System**
-
-An embedded security prototype combining Arduino, RFID access control, motion detection and GSM alerts.
-</td>
-</tr>
-</table>
-
-<div align="center"><img src="./assets/section-toolkit.gif" width="100%" alt="Animated toolkit section header"/></div>
-<div align="center"><img src="./assets/toolkit-animated.gif" width="100%" alt="Animated toolkit panel for languages, web and 3D technologies, and cloud tools"/></div>
-
-I work across **Java, C/C++, Python, JavaScript, SQL, React, Three.js, Node.js, Express, MongoDB, AWS, Git, GitHub and modern deployment platforms**. I'm continuing to deepen my fundamentals through projects and consistent practice.
-
-<div align="center"><img src="./assets/section-telemetry.gif" width="100%" alt="Animated GitHub telemetry section header"/></div>
-<div align="center">
-<img src="./assets/telemetry-animated.gif" width="100%" alt="Animated telemetry panel with moving progress bars"/>
-<br/><br/>
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=adarshmuchatte-lang&show_icons=true&hide_border=true&bg_color=0d1818&title_color=8abfa0&text_color=e5eadf&icon_color=d89b6b" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshmuchatte-lang&layout=compact&hide_border=true&bg_color=0d1818&title_color=8abfa0&text_color=e5eadf" alt="Most used languages"/>
-<br/>
-<img src="https://streak-stats.demolab.com?user=adarshmuchatte-lang&hide_border=true&background=0d1818&ring=456c61&fire=d89b6b&currStreakNum=8abfa0&sideNums=e5eadf&currStreakLabel=8abfa0&sideLabels=e5eadf&dates=91a69a" alt="GitHub contribution streak"/>
-</div>
-<sub>Third-party stats may occasionally be unavailable or delayed.</sub>
-
-<div align="center"><img src="./assets/section-milestones.gif" width="100%" alt="Animated milestones section header"/></div>
-- **Hack2skill Challenge 6 — Urban Air Quality Assistant:** reported 95.6/100 AI evaluation score; rank #702 out of 57,107 participants.
-- **International Research Olympiad:** qualified.
-- **MHT CET 2024:** 97.85 percentile (PCM).
-- **Learning milestones:** Google AI Essentials and Prompting Essentials, Google Cloud Generative AI, Anthropic Claude 101, IBM Python for Data Science, McKinsey.org Forward, and virtual job simulations.
-
-I treat certificates and simulations as learning milestones — the projects above are where I try to turn that learning into working software.
-
-<div align="center"><img src="./assets/section-connect.gif" width="100%" alt="Animated contact section header"/></div>
-I'm happy to connect about software engineering, full-stack development, AI applications, cloud architecture or creative web experiments.
+## `02 / FEATURED MISSION — CLOUDARCHITECT AI`
 
 <div align="center">
-<a href="https://github.com/adarshmuchatte-lang?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-244a42?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-<a href="https://www.linkedin.com/in/adarsh-muchatte-9a3582332"><img src="https://img.shields.io/badge/LINKEDIN-456c61?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:adarshmuchatte@gmail.com"><img src="https://img.shields.io/badge/EMAIL-d89b6b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<br/><br/>
-*Curiosity is the compass. Code is the craft. The next world is still loading.*
+
+<a href="https://github.com/adarshmuchatte-lang/cloudarchitect-ai">
+  <img src="./assets/card-cloudarchitect-ai.svg" width="100%" alt="CloudArchitect AI — AI-powered AWS architecture intelligence" />
+</a>
+
+### ☁️ CLOUDARCHITECT AI
+
+**DESIGN THE CLOUD. INTELLIGENTLY.**
+
+An AWS architecture recommendation platform that combines deterministic service selection with optional Amazon Bedrock explanations. The application includes Cognito authentication, a Lambda/API Gateway backend, DynamoDB-backed recommendation history, an interactive architecture graph, and PNG/SVG graph exports.
+
+<a href="https://github.com/adarshmuchatte-lang/cloudarchitect-ai">
+  <img src="https://img.shields.io/badge/OPEN%20PROJECT-CloudArchitect%20AI-00CFFF?style=for-the-badge&logo=github&logoColor=0b0f14" alt="Open CloudArchitect AI repository" />
+</a>
+
+<br />
+
+<img src="https://img.shields.io/badge/AWS-Lambda%20%7C%20API%20Gateway-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Lambda and API Gateway" />
+<img src="https://img.shields.io/badge/AI-Amazon%20Bedrock-8A2BE2?style=flat-square&logo=amazonaws&logoColor=white" alt="Amazon Bedrock" />
+<img src="https://img.shields.io/badge/Auth-Amazon%20Cognito-DD344C?style=flat-square&logo=amazonaws&logoColor=white" alt="Amazon Cognito" />
+<img src="https://img.shields.io/badge/Database-DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="Amazon DynamoDB" />
+
 </div>
+
+> **Architecture note:** the recommendation engine chooses services using deterministic rules; Bedrock is used to explain the result, not to make the service-selection decision. Cost labels are qualitative categories, not live AWS price estimates.
+
+## `03 / OTHER PROJECTS`
+
+<div align="center">
+
+<a href="https://github.com/adarshmuchatte-lang/Exodus">
+  <img src="./assets/card-exodus.svg" width="100%" alt="EXODUS — humanity's last generation ship" />
+</a>
+
+**[EXODUS](https://github.com/adarshmuchatte-lang/Exodus)**  
+A futuristic generation-ship concept.
+
+---
+
+<a href="https://github.com/adarshmuchatte-lang/dimensional-portal">
+  <img src="./assets/card-dimensional-portal.svg" width="100%" alt="DIMENSIONAL PORTAL — step through the rift" />
+</a>
+
+**[DIMENSIONAL PORTAL](https://github.com/adarshmuchatte-lang/dimensional-portal)**  
+An immersive portal-inspired web experience.
+
+---
+
+<a href="https://github.com/adarshmuchatte-lang/abyss-the-last-frontier">
+  <img src="./assets/card-abyss.svg" width="100%" alt="ABYSS — the last frontier" />
+</a>
+
+**[ABYSS — THE LAST FRONTIER](https://github.com/adarshmuchatte-lang/abyss-the-last-frontier)**  
+An underwater exploration experience built for the browser.
+
+---
+
+<a href="https://github.com/adarshmuchatte-lang/LeetCode-Solutions">
+  <img src="./assets/card-leetcode.svg" width="100%" alt="LeetCode solutions" />
+</a>
+
+**[LEETCODE SOLUTIONS](https://github.com/adarshmuchatte-lang/LeetCode-Solutions)**  
+A place to practise coding problems and improve problem-solving.
+
+</div>
+
+## `04 / TECH ARSENAL`
+
+<div align="center">
+  <img src="./assets/section-arsenal.svg" width="100%" alt="Tech arsenal" />
+  <br />
+  <img src="./assets/stack.svg" width="100%" alt="Languages, frontend technologies, cloud technologies, and developer tools" />
+</div>
+
+### Current focus
+
+<p>
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-0b0f14?style=flat-square&logo=javascript&logoColor=7dd3fc" alt="Frontend technologies" />
+  <img src="https://img.shields.io/badge/3D%20Web-Three.js-0b0f14?style=flat-square&logo=threedotjs&logoColor=7dd3fc" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Cloud-AWS-0b0f14?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/AI-Amazon%20Bedrock-0b0f14?style=flat-square&logo=amazonaws&logoColor=a855f7" alt="Amazon Bedrock" />
+  <img src="https://img.shields.io/badge/Programming-C%2B%2B%20%7C%20Java-0b0f14?style=flat-square&logo=codeforces&logoColor=ec4899" alt="C++ and Java" />
+  <img src="https://img.shields.io/badge/Tools-GitHub%20%7C%20VS%20Code-0b0f14?style=flat-square&logo=github&logoColor=a855f7" alt="Developer tools" />
+</p>
+
+I'm continuing to develop my skills across **React, Node.js, Express, MongoDB, SQL, AWS, and modern web development** while building projects and practising DSA.
+
+## `05 / TELEMETRY`
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=adarshmuchatte-lang&show_icons=true&hide_border=true&bg_color=0b0f14&title_color=7dd3fc&text_color=c9d1d9&icon_color=ec4899" alt="GitHub statistics" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshmuchatte-lang&layout=donut&hide_border=true&bg_color=0b0f14&title_color=a855f7&text_color=c9d1d9" alt="Most-used languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=adarshmuchatte-lang&hide_border=true&background=0b0f14&ring=ec4899&fire=7dd3fc&currStreakNum=7dd3fc&currStreakLabel=a855f7&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
+
+<br /><br />
+
+<img src="https://github-profile-trophy.vercel.app/?username=adarshmuchatte-lang&theme=nord&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub profile trophies" />
+
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshmuchatte-lang&bg_color=0b0f14&color=7dd3fc&line=ec4899&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+
+</div>
+
+## `06 / OPEN COMMS CHANNEL`
+
+<div align="center">
+
+<img src="./assets/section-comms.svg" width="100%" alt="Open communications channel" />
+
+<a href="https://www.linkedin.com/in/adarsh-muchatte-9a3582332">
+  <img src="./assets/btn-linkedin.svg" width="260" alt="Connect on LinkedIn" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:adarshmuchatte@gmail.com">
+  <img src="./assets/btn-email.svg" width="260" alt="Send me an email" />
+</a>
+
+<br /><br />
+
+<a href="https://github.com/adarshmuchatte-lang?tab=repositories">
+  <img src="https://img.shields.io/badge/TRANSMISSION-EXPLORE%20MY%20REPOSITORIES-0b0f14?style=for-the-badge&logo=github&logoColor=7dd3fc" alt="Explore all repositories" />
+</a>
+
+<br /><br />
+
+<img src="./assets/footer.svg" width="100%" alt="End of transmission" />
+
+</div>
+
+
